@@ -2,6 +2,8 @@
 
 Game puzzle tentang kos Pak Arif. Semua lampu kamar harus dimatikan. Masalahnya, setiap saklar juga mengubah lampu kamar di sebelahnya. Coba selesaikan dengan langkah sesedikit mungkin.
 
+**Main langsung:** [buka prototipe di Figma](https://www.figma.com/proto/lxi6k5novcmILr8Dd4xDTd?node-id=1-32&starting-point-node-id=1%3A32&scaling=contain&hide-ui=1)
+
 ## Cara main
 
 - Tekan satu kamar untuk menyalakan atau mematikan lampunya
